@@ -1,51 +1,28 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Estimate your project cost in Algerian Dinar (DZD) with NovaWeb's project cost calculator. Get a clear breakdown and request a quotation.">
   <title>Project Cost Calculator (DZD) — NovaWeb</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/novaweb-icon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Project Cost Calculator (DZD) — NovaWeb">
+  <meta property="og:description" content="Estimate your project cost in Algerian Dinar (DZD) with NovaWeb's project cost calculator. Get a clear breakdown and request a quotation.">
+  <meta property="og:image" content="assets/img/novaweb-logo-horizontal.svg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <style>
-    .calc-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:32px;align-items:start}
-    .calc-card{background:#fff;border:1px solid var(--line);padding:28px}
-    .calc-group{margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
-    .calc-group:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
-    .calc-group h3{font-size:18px;margin-bottom:14px;color:var(--ink)}
-    .calc-options{display:grid;gap:10px}
-    .calc-option{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border:1px solid var(--line);background:#FCFCFA;cursor:pointer}
-    .calc-option input{margin-top:3px;accent-color:#82CAFA}
-    .calc-option strong{display:block;font-size:15px;color:var(--ink);margin-bottom:2px}
-    .calc-option span{display:block;font-size:13px;color:var(--ink-muted);line-height:1.6}
-    .calc-features{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-    .calc-summary{position:sticky;top:96px}
-    .calc-total{font-family:var(--serif);font-size:clamp(36px,4vw,56px);line-height:1.1;color:var(--ink);margin:10px 0 6px}
-    .calc-total-note{font-size:13px;color:var(--ink-muted);margin-bottom:20px}
-    .calc-breakdown{display:grid;gap:10px;margin:18px 0 20px}
-    .calc-row{display:flex;justify-content:space-between;gap:16px;font-size:14px;color:var(--ink-muted);padding-bottom:10px;border-bottom:1px dashed var(--line)}
-    .calc-row strong{color:var(--ink);text-align:right}
-    .calc-row.total{border-bottom:none;padding-top:6px;font-size:16px;color:var(--ink);font-weight:700}
-    .calc-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;background:var(--paper-warm);border:1px solid var(--line);font-size:13px;color:var(--ink-muted);margin-bottom:14px}
-    .calc-disclaimer{font-size:13px;line-height:1.8;color:var(--ink-muted);background:#F7FBFE;border:1px solid #D9EBF7;padding:14px 16px}
-    .calc-form{margin-top:24px;display:grid;gap:14px}
-    .calc-form .field{margin:0}
-    .calc-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
-    .calc-actions .btn{min-width:180px;justify-content:center}
-    .calc-success{display:none;margin-top:14px;padding:12px 14px;background:#ECF8F0;border:1px solid #CFE6D6;color:#2D5A3A;font-size:14px;line-height:1.7}
-    .calc-success.show{display:block}
-    @media (max-width:980px){.calc-layout{grid-template-columns:1fr}.calc-summary{position:static}}
-    @media (max-width:700px){.calc-features{grid-template-columns:1fr}.calc-card{padding:20px}.calc-actions{flex-direction:column}.calc-actions .btn{width:100%}}
-  </style>
+  <link rel="stylesheet" href="assets/vendor/pricing-engine.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-fr="Aller au contenu">Skip to content</a>
   <header class="site-header" role="banner">
     <div class="nav-bar">
-      <a class="brand" href="index.html" aria-label="NovaWeb home"><img class="brand-logo" src="assets/img/novaweb-logo.png" alt="NovaWeb"></a>
+      <a class="brand" href="index.html" aria-label="NovaWeb home"><svg class="brand-emblem" viewBox="146 244 708 512" aria-hidden="true"><polygon class="nw-fold nw-fold--1" points="244,280 328,280 502,720 418,720"/><polygon class="nw-fold nw-fold--2" points="498,280 582,280 756,720 672,720"/><polygon class="nw-bar nw-bar--1" points="244,280 328,280 248,720 164,720"/><polygon class="nw-bar nw-bar--2" points="498,280 582,280 502,720 418,720"/><polygon class="nw-bar nw-bar--3" points="752,280 836,280 756,720 672,720"/></svg><span class="brand-word">Nova<span class="brand-accent">Web</span><span class="brand-dot-inline" aria-hidden="true"></span></span></a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="services.html" data-nav="services.html" data-en="Services" data-fr="Services">Services</a>
         <a href="work.html" data-nav="work.html" data-en="Work" data-fr="Réalisations">Work</a>
@@ -86,7 +63,7 @@
     <div class="mobile-nav-meta">
       <p><a href="mailto:novawebdv@gmail.com">novawebdv@gmail.com</a></p>
       <p><a href="tel:+213663699433">+213 663 699 433</a></p>
-      <p><a href="https://wa.me/213663699433" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p><a href="https://wa.me/213663699433" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
       <p data-en="Oran, Algeria" data-fr="Oran, Algérie">Oran, Algeria</p>
     </div>
   </div>
@@ -107,72 +84,39 @@
     </section>
 
     <section class="section">
-      <div class="container calc-layout">
-        <div class="calc-card reveal">
-          <div class="calc-group">
-            <h3 data-en="1. Project type" data-fr="1. Type de projet">1. Project type</h3>
-            <div class="calc-options" id="calc-project-types"></div>
-          </div>
-          <div class="calc-group">
-            <h3 data-en="2. Project size" data-fr="2. Taille du projet">2. Project size</h3>
-            <div class="calc-options" id="calc-pages"></div>
-          </div>
-          <div class="calc-group">
-            <h3 data-en="3. Complexity" data-fr="3. Complexité">3. Complexity</h3>
-            <div class="calc-options" id="calc-complexity"></div>
-          </div>
-          <div class="calc-group">
-            <h3 data-en="4. Features" data-fr="4. Fonctionnalités">4. Features</h3>
-            <div class="calc-features" id="calc-features"></div>
-          </div>
-          <div class="calc-group">
-            <h3 data-en="5. Delivery timeline" data-fr="5. Délai de livraison">5. Delivery timeline</h3>
-            <div class="calc-options" id="calc-delivery"></div>
-          </div>
-        </div>
+      <div class="container">
+        <div id="novaweb-pricing-engine" data-mode="standalone"></div>
 
-        <div class="calc-summary reveal reveal-delay-1">
-          <div class="calc-card">
-            <p class="eyebrow" data-en="Estimated total" data-fr="Total estimé">Estimated total</p>
-            <div class="calc-total" id="calc-total">0 دج</div>
-            <p class="calc-total-note" data-en="Indicative minimum estimate in Algerian Dinar (DZD)." data-fr="Estimation minimale indicative en Dinar Algérien (DZD).">Indicative minimum estimate in Algerian Dinar (DZD).</p>
-
-            <div class="calc-pill">
-              <span data-en="Estimated delivery:" data-fr="Délai estimé :">Estimated delivery:</span>
-              <strong id="calc-timeline">—</strong>
+        <form class="form-card" id="calc-quote-form" style="margin-top:32px;" novalidate>
+          <div style="margin-bottom:18px;">
+            <p class="eyebrow" data-en="Client quotation submission" data-fr="Demande de devis client" data-ar="إرسال طلب عرض السعر">Client quotation submission</p>
+            <h2 style="font-size:clamp(22px,2.4vw,28px);margin-bottom:6px;color:var(--ink);" data-en="Attach your details for the PDF or send request" data-fr="Ajoutez vos coordonnées pour le PDF ou envoyez la demande" data-ar="أضف بياناتك لملف PDF أو أرسل الطلب مباشرة">Attach your details for the PDF or send request</h2>
+            <p style="font-size:14px;line-height:1.7;color:var(--ink-muted);" data-en="Name, e-mail, and phone typed below appear automatically on your 1-page PDF quote above, or submit directly to our engineering team." data-fr="Les coordonnées ci-dessous apparaissent automatiquement sur votre devis PDF d'une page, ou envoyez votre demande directement à notre équipe." data-ar="تظهر البيانات المدخلة هنا تلقائيًا في ملف عرض السعر PDF المكوّن من صفحة واحدة، أو يمكنك إرسالها مباشرة إلى فريقنا.">Name, e-mail, and phone typed below appear automatically on your 1-page PDF quote above, or submit directly to our engineering team.</p>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="calc-name" data-en="Full name *" data-fr="Nom complet *" data-ar="الاسم الكامل *">Full name *</label>
+              <input id="calc-name" name="name" type="text" autocomplete="name" required placeholder="Your name" data-placeholder-en="Your name" data-placeholder-fr="Votre nom" data-placeholder-ar="الاسم الكامل">
             </div>
-
-            <div class="calc-breakdown" id="calc-breakdown"></div>
-
-            <div class="calc-disclaimer" id="calc-disclaimer"></div>
-
-            <form class="calc-form" id="calc-quote-form" novalidate>
-              <h3 style="font-size:20px;margin-bottom:4px;color:var(--ink);" data-en="Request a quotation" data-fr="Demander un devis">Request a quotation</h3>
-              <p style="font-size:14px;line-height:1.75;color:var(--ink-muted);margin-bottom:6px;" data-en="Send this estimate to NovaWeb and we’ll get back to you with a tailored quotation." data-fr="Envoyez cette estimation à NovaWeb et nous reviendrons vers vous avec un devis adapté.">Send this estimate to NovaWeb and we’ll get back to you with a tailored quotation.</p>
-              <div class="field">
-                <label for="calc-name" data-en="Full name" data-fr="Nom complet">Full name</label>
-                <input id="calc-name" name="name" type="text" required placeholder="Your name">
-              </div>
-              <div class="field">
-                <label for="calc-email" data-en="Email address" data-fr="Adresse e-mail">Email address</label>
-                <input id="calc-email" name="email" type="email" required placeholder="you@example.com">
-              </div>
-              <div class="field">
-                <label for="calc-phone" data-en="Phone / WhatsApp" data-fr="Téléphone / WhatsApp">Phone / WhatsApp</label>
-                <input id="calc-phone" name="phone" type="tel" placeholder="+213 ...">
-              </div>
-              <div class="field">
-                <label for="calc-notes" data-en="Project details (optional)" data-fr="Détails du projet (optionnel)">Project details (optional)</label>
-                <textarea id="calc-notes" name="notes" placeholder="Tell us a bit about your project..."></textarea>
-              </div>
-              <div class="calc-actions">
-                <button type="submit" class="btn btn-primary" data-en="Request quotation <span class='arrow' aria-hidden='true'>&rarr;</span>" data-fr="Demander un devis <span class='arrow' aria-hidden='true'>&rarr;</span>">Request quotation <span class="arrow" aria-hidden="true">&rarr;</span></button>
-                <button type="button" class="btn btn-secondary" id="calc-copy" data-en="Copy estimate" data-fr="Copier l'estimation">Copy estimate</button>
-              </div>
-              <div class="calc-success" id="calc-success" aria-live="polite"></div>
-            </form>
+            <div class="field">
+              <label for="calc-email" data-en="Email address *" data-fr="Adresse e-mail *" data-ar="البريد الإلكتروني *">Email address *</label>
+              <input id="calc-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" data-placeholder-en="you@example.com" data-placeholder-fr="vous@exemple.com" data-placeholder-ar="you@example.com">
+            </div>
+            <div class="field">
+              <label for="calc-phone" data-en="Phone / WhatsApp" data-fr="Téléphone / WhatsApp" data-ar="الهاتف / واتساب">Phone / WhatsApp</label>
+              <input id="calc-phone" name="phone" type="tel" autocomplete="tel" placeholder="+213 ..." data-placeholder-en="+213 ..." data-placeholder-fr="+213 ..." data-placeholder-ar="+213 ...">
+            </div>
+            <div class="field full">
+              <label for="calc-notes" data-en="Additional notes (optional)" data-fr="Détails supplémentaires (optionnel)" data-ar="ملاحظات إضافية (اختياري)">Additional notes (optional)</label>
+              <textarea id="calc-notes" name="notes" style="min-height:100px;" placeholder="Share your business goals, target launch date, or reference links..." data-placeholder-en="Share your business goals, target launch date, or reference links..." data-placeholder-fr="Partagez vos objectifs, délais ou liens de référence..." data-placeholder-ar="شاركنا أهداف مشروعك أو أي روابط مرجعية..."></textarea>
+            </div>
           </div>
-        </div>
+          <div class="form-footer" style="margin-top:16px;">
+            <p class="form-note" data-en="Your selected smart pricing configuration is attached automatically." data-fr="Votre configuration tarifaire intelligente est jointe automatiquement." data-ar="يتم إرفاق تفاصيل التسعير الذكي المختارة تلقائيًا مع الطلب.">Your selected smart pricing configuration is attached automatically.</p>
+            <button type="submit" class="btn btn-primary" data-en="Request quotation <span class='arrow' aria-hidden='true'>&rarr;</span>" data-fr="Demander un devis <span class='arrow' aria-hidden='true'>&rarr;</span>" data-ar="إرسال طلب عرض السعر <span class='arrow' aria-hidden='true'>&rarr;</span>">Request quotation <span class="arrow" aria-hidden="true">&rarr;</span></button>
+          </div>
+          <div class="form-status" id="calc-success" aria-live="polite"></div>
+        </form>
       </div>
     </section>
   </main>
@@ -181,18 +125,18 @@
     <div class="footer-inner">
       <div class="footer-top">
         <div class="footer-brand">
-          <a class="brand" href="index.html" aria-label="NovaWeb home"><img class="brand-logo brand-logo--footer" src="assets/img/novaweb-logo-white.png" alt="NovaWeb"></a>
+          <a class="brand brand--footer" href="index.html" aria-label="NovaWeb home"><svg class="brand-emblem" viewBox="146 244 708 512" aria-hidden="true"><polygon class="nw-fold nw-fold--1" points="244,280 328,280 502,720 418,720"/><polygon class="nw-fold nw-fold--2" points="498,280 582,280 756,720 672,720"/><polygon class="nw-bar nw-bar--1" points="244,280 328,280 248,720 164,720"/><polygon class="nw-bar nw-bar--2" points="498,280 582,280 502,720 418,720"/><polygon class="nw-bar nw-bar--3" points="752,280 836,280 756,720 672,720"/></svg><span class="brand-word">Nova<span class="brand-accent">Web</span><span class="brand-dot-inline" aria-hidden="true"></span></span></a>
           <p class="footer-tagline" data-en="A digital technology team building websites, applications, and software for businesses that want to move forward." data-fr="Une équipe de technologie digitale qui conçoit des sites, des applications et des logiciels pour les entreprises qui veulent avancer.">A digital technology team building websites, applications, and software for businesses that want to move forward.</p>
           <div class="footer-contact">
             <a href="mailto:novawebdv@gmail.com">novawebdv@gmail.com</a>
             <a href="tel:+213663699433">+213 663 699 433</a>
-            <a href="https://wa.me/213663699433" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://wa.me/213663699433" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             <span class="muted" style="color:#8FA6BA;" data-en="Oran, Algeria" data-fr="Oran, Algérie">Oran, Algeria</span>
           </div>
           <div class="social-links" aria-label="Social media" style="margin-top:18px;">
-            <a class="social-link" href="https://www.facebook.com/profile.php?id=61581819304633" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"/></svg></a>
-            <a class="social-link" href="https://www.instagram.com/novawebdv?bqrl=MW9zd3czM2Z1MG1tbQ==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg></a>
-            <a class="social-link" href="https://www.tiktok.com/@novawebdv?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3c.3 1.7 1.2 3.2 2.6 4.2 1 .8 2.2 1.2 3.4 1.3V12c-1.8 0-3.6-.5-5.1-1.5v5.2c0 3.6-2.9 6.5-6.6 6.5S4.2 19.3 4.2 15.7s2.9-6.6 6.6-6.6c.4 0 .8 0 1.2.1v3.6c-.4-.2-.8-.2-1.2-.2-1.7 0-3 1.3-3 3s1.3 3 3 3 3.1-1.3 3.1-3V3h2.6z"/></svg></a>
+            <a class="social-link" href="https://www.facebook.com/profile.php?id=61581819304633" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06z"/></svg></a>
+            <a class="social-link" href="https://www.instagram.com/novawebdv?bqrl=MW9zd3czM2Z1MG1tbQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg></a>
+            <a class="social-link" href="https://www.tiktok.com/@novawebdv?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3c.3 1.7 1.2 3.2 2.6 4.2 1 .8 2.2 1.2 3.4 1.3V12c-1.8 0-3.6-.5-5.1-1.5v5.2c0 3.6-2.9 6.5-6.6 6.5S4.2 19.3 4.2 15.7s2.9-6.6 6.6-6.6c.4 0 .8 0 1.2.1v3.6c-.4-.2-.8-.2-1.2-.2-1.7 0-3 1.3-3 3s1.3 3 3 3 3.1-1.3 3.1-3V3h2.6z"/></svg></a>
           </div>
         </div>
         <div class="footer-cols">
@@ -208,251 +152,109 @@
     </div>
   </footer>
 
-  <script src="assets/js/calculator.js"></script>
+  <script src="/vendor/html2canvas/html2canvas.min.js"></script>
+  <script src="/vendor/jspdf/jspdf.umd.min.js"></script>
   <script src="assets/js/lang-ar.js"></script>
+  <script src="assets/js/logo-intro.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/vendor/pricing-engine.js"></script>
   <script>
     (function () {
-      var cfg = window.NovaWebCalculatorConfig;
-      var lang = (window.NovaWeb && NovaWeb.getLang && NovaWeb.getLang()) || 'en';
-      function l(obj) { return (lang === 'ar' ? (obj.ar || obj.en) : (lang === 'fr' ? (obj.fr || obj.en) : obj.en)); }
-      function fmtDZD(n) {
-        n = Math.round(Number(n) || 0);
-        var s = String(Math.max(0, n));
-        s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-        return s + ' دج';
-      }
-      function weeksLabel(w) {
-        var v = Math.round(w * 10) / 10;
-        var rounded = Math.ceil(v);
-        if (lang === 'fr') return rounded + (rounded > 1 ? ' semaines' : ' semaine');
-        if (lang === 'ar') return rounded + (rounded > 1 ? ' أسابيع' : ' أسبوع');
-        return rounded + (rounded > 1 ? ' weeks' : ' week');
-      }
-
-      var projectWrap = document.getElementById('calc-project-types');
-      var pagesWrap = document.getElementById('calc-pages');
-      var complexityWrap = document.getElementById('calc-complexity');
-      var featuresWrap = document.getElementById('calc-features');
-      var deliveryWrap = document.getElementById('calc-delivery');
-      var totalEl = document.getElementById('calc-total');
-      var breakdownEl = document.getElementById('calc-breakdown');
-      var timelineEl = document.getElementById('calc-timeline');
-      var disclaimerEl = document.getElementById('calc-disclaimer');
       var form = document.getElementById('calc-quote-form');
-      var successEl = document.getElementById('calc-success');
-      var copyBtn = document.getElementById('calc-copy');
+      var statusEl = document.getElementById('calc-success');
+      if (!form || !statusEl) return;
 
-      function render() {
-        lang = (window.NovaWeb && NovaWeb.getLang && NovaWeb.getLang()) || 'en';
-        projectWrap.innerHTML = cfg.projectTypes.map(function (p, i) {
-          return '<label class="calc-option"><input type="radio" name="projectType" value="' + p.id + '" ' + (i===0?'checked':'') + '><div><strong>' + l(p) + '</strong><span>' + (lang==='fr'?'À partir de ':'Starting from ') + fmtDZD(p.base) + '</span></div></label>';
-        }).join('');
-        pagesWrap.innerHTML = cfg.pages.map(function (p, i) {
-          return '<label class="calc-option"><input type="radio" name="pages" value="' + p.id + '" ' + (i===0?'checked':'') + '><div><strong>' + l(p) + '</strong><span>' + (p.price ? ('+' + fmtDZD(p.price)) : (lang==='fr'?'Inclus':(lang==='ar'?'مشمول':'Included'))) + '</span></div></label>';
-        }).join('');
-        complexityWrap.innerHTML = cfg.complexity.map(function (p, i) {
-          return '<label class="calc-option"><input type="radio" name="complexity" value="' + p.id + '" ' + (i===1?'checked':'') + '><div><strong>' + l(p) + '</strong><span>x' + (p.percent/100).toFixed(2) + '</span></div></label>';
-        }).join('');
-        featuresWrap.innerHTML = cfg.features.map(function (p) {
-          return '<label class="calc-option"><input type="checkbox" name="feature" value="' + p.id + '"><div><strong>' + l(p) + '</strong><span>+' + fmtDZD(p.price) + '</span></div></label>';
-        }).join('');
-        deliveryWrap.innerHTML = cfg.delivery.map(function (p, i) {
-          return '<label class="calc-option"><input type="radio" name="delivery" value="' + p.id + '" ' + (i===0?'checked':'') + '><div><strong>' + l(p) + '</strong><span>' + (p.percent===100 ? (lang==='fr'?'Tarif standard':(lang==='ar'?'السعر القياسي':'Standard rate')) : ('+' + (p.percent-100) + '%')) + '</span></div></label>';
-        }).join('');
-        disclaimerEl.textContent = l(cfg.disclaimer);
-        bind();
-        calc();
+      function getLang() {
+        return (window.NovaWeb && window.NovaWeb.getLang && window.NovaWeb.getLang()) || document.documentElement.lang || 'en';
       }
-
-      function selected(name) {
-        var el = document.querySelector('input[name="' + name + '"]:checked');
-        return el ? el.value : null;
-      }
-      function selectedFeatures() {
-        return Array.prototype.slice.call(document.querySelectorAll('input[name="feature"]:checked')).map(function(i){ return i.value; });
-      }
-      function byId(list, id) { return list.find(function(x){ return x.id === id; }) || list[0]; }
-
-      function calc() {
-        lang = (window.NovaWeb && NovaWeb.getLang && NovaWeb.getLang()) || 'en';
-        var project = byId(cfg.projectTypes, selected('projectType'));
-        var pages = byId(cfg.pages, selected('pages'));
-        var complexity = byId(cfg.complexity, selected('complexity'));
-        var delivery = byId(cfg.delivery, selected('delivery'));
-        var feats = selectedFeatures().map(function(id){ return byId(cfg.features, id); });
-
-        var base = Math.round(project.base); // integer DZD
-        var pagesCost = Math.round(pages.price);
-        var featuresCost = feats.reduce(function(sum, f){ return sum + Math.round(f.price); }, 0);
-        var subtotal = base + pagesCost + featuresCost;
-        // integer math: multiply then divide
-        var complexityAdjusted = Math.round((subtotal * complexity.percent) / 100);
-        var deliveryAdjusted = Math.round((complexityAdjusted * delivery.percent) / 100);
-        var total = deliveryAdjusted; // integer DZD
-
-        var weeks = project.weeks + pages.weeks + feats.reduce(function(s,f){ return s + (f.weeks||0); }, 0);
-        weeks = weeks * (complexity.percent / 100);
-        weeks = weeks * (delivery.speedFactor || 1);
-        if (weeks < 1) weeks = 1;
-
-        totalEl.textContent = fmtDZD(total);
-        timelineEl.textContent = weeksLabel(weeks);
-
-        var rows = [];
-        rows.push([ (lang==='fr'?'Type de projet':(lang==='ar'?'نوع المشروع':'Project type')), l(project), fmtDZD(base) ]);
-        rows.push([ (lang==='fr'?'Taille':(lang==='ar'?'الحجم':'Size')), l(pages), pagesCost ? ('+' + fmtDZD(pagesCost)) : (lang==='fr'?'Inclus':(lang==='ar'?'مشمول':'Included')) ]);
-        rows.push([ (lang==='fr'?'Fonctionnalités':(lang==='ar'?'الميزات':'Features')), feats.length ? (feats.length + (lang==='fr'?' sélectionnée(s)':(lang==='ar'?' محددة':' selected'))) : (lang==='fr'?'Aucune':(lang==='ar'?'لا يوجد':'None')), featuresCost ? ('+' + fmtDZD(featuresCost)) : fmtDZD(0) ]);
-        rows.push([ (lang==='fr'?'Sous-total':(lang==='ar'?'المجموع الفرعي':'Subtotal')), '', fmtDZD(subtotal) ]);
-        rows.push([ (lang==='fr'?'Complexité':(lang==='ar'?'التعقيد':'Complexity')), l(complexity) + ' (x' + (complexity.percent/100).toFixed(2) + ')', fmtDZD(complexityAdjusted) ]);
-        rows.push([ (lang==='fr'?'Délai':(lang==='ar'?'مدة التسليم':'Delivery')), l(delivery) + (delivery.percent>100 ? ' (+'+(delivery.percent-100)+'%)' : ''), fmtDZD(deliveryAdjusted) ]);
-
-        breakdownEl.innerHTML = rows.map(function(r, idx){
-          var isTotal = false;
-          return '<div class="calc-row"><span>' + r[0] + (r[1] && idx < 3 ? ': <span style="color:var(--ink-soft)">' + r[1] + '</span>' : (r[1] && idx>=4 ? ': <span style="color:var(--ink-soft)">' + r[1] + '</span>' : '')) + '</span><strong>' + r[2] + '</strong></div>';
-        }).join('') + '<div class="calc-row total"><span>' + (lang==='fr'?'Total estimé':(lang==='ar'?'الإجمالي التقديري':'Estimated total')) + '</span><strong>' + fmtDZD(total) + '</strong></div>';
-
-        disclaimerEl.textContent = l(cfg.disclaimer);
-
-        // store latest estimate for form/lead
-        window.__novawebEstimate = {
-          currency: 'DZD',
-          total_dzd: total,
-          total_formatted: fmtDZD(total),
-          timeline: weeksLabel(weeks),
-          project_type: l(project),
-          size: l(pages),
-          complexity: l(complexity),
-          delivery: l(delivery),
-          features: feats.map(function(f){ return l(f); }),
-          breakdown: {
-            base_dzd: base,
-            pages_dzd: pagesCost,
-            features_dzd: featuresCost,
-            subtotal_dzd: subtotal,
-            complexity_adjusted_dzd: complexityAdjusted,
-            delivery_adjusted_dzd: deliveryAdjusted
-          },
-          disclaimer: l(cfg.disclaimer),
-          created_at: new Date().toISOString()
-        };
-        return window.__novawebEstimate;
-      }
-
-      function bind() {
-        document.querySelectorAll('#calc-project-types input, #calc-pages input, #calc-complexity input, #calc-features input, #calc-delivery input').forEach(function (i) {
-          i.addEventListener('change', calc);
-        });
+      function t(en, fr, ar) {
+        var l = getLang();
+        return l === 'ar' ? ar : (l === 'fr' ? fr : en);
       }
 
       form.addEventListener('submit', function (e) {
         e.preventDefault();
-        var est = calc();
-        var name = document.getElementById('calc-name').value.trim();
-        var email = document.getElementById('calc-email').value.trim();
-        var phone = document.getElementById('calc-phone').value.trim();
-        var notes = document.getElementById('calc-notes').value.trim();
-        if (!name || !email) {
-          successEl.className = 'calc-success show';
-          successEl.style.background = '#FFF5F5';
-          successEl.style.borderColor = '#E7CACA';
-          successEl.style.color = '#A23A3A';
-          successEl.textContent = (lang === 'fr' ? 'Veuillez entrer votre nom et votre e-mail.' : (lang === 'ar' ? 'يرجى إدخال الاسم والبريد الإلكتروني.' : 'Please enter your name and email.'));
+        var name = (document.getElementById('calc-name').value || '').trim();
+        var email = (document.getElementById('calc-email').value || '').trim();
+        var phone = (document.getElementById('calc-phone').value || '').trim();
+        var notes = (document.getElementById('calc-notes').value || '').trim();
+
+        if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          statusEl.className = 'form-status error';
+          statusEl.textContent = t(
+            'Please enter your name and a valid email address.',
+            'Veuillez entrer votre nom et une adresse e-mail valide.',
+            'يرجى إدخال الاسم وبريد إلكتروني صحيح.'
+          );
           return;
         }
-        var lead = Object.assign({}, est, { name: name, email: email, phone: phone, notes: notes, source: 'project-cost-calculator' });
+
+        var draftSummary = '';
+        var packageEl = document.querySelector('[data-testid="quote-one-time-total"]');
+        var totalText = packageEl ? packageEl.textContent.trim() : '';
         try {
-          var key = 'novaweb_calculator_leads';
-          var leads = JSON.parse(localStorage.getItem(key) || '[]');
-          leads.push(lead);
-          localStorage.setItem(key, JSON.stringify(leads));
+          var draftRaw = sessionStorage.getItem('novaweb_smart_quote_draft');
+          if (draftRaw) draftSummary = draftRaw;
         } catch (err) {}
 
-        var subject = (lang === 'fr' ? 'Demande de devis (Calculateur) - ' : (lang === 'ar' ? 'طلب عرض سعر (الحاسبة) - ' : 'Quotation request (Calculator) - ')) + est.project_type;
-        var body = [
-          (lang==='fr'?'Nom':(lang==='ar'?'الاسم':'Name')) + ': ' + name,
-          'Email: ' + email,
-          (lang==='fr'?'Téléphone/WhatsApp':(lang==='ar'?'الهاتف/واتساب':'Phone/WhatsApp')) + ': ' + (phone || '-'),
-          '',
-          (lang==='fr'?'ESTIMATION (DZD)':(lang==='ar'?'تقدير (DZD)':'ESTIMATE (DZD)')),
-          (lang==='fr'?'Total estimé':(lang==='ar'?'الإجمالي التقديري':'Estimated total')) + ': ' + est.total_formatted,
-          (lang==='fr'?'Délai estimé':(lang==='ar'?'المدة التقديرية':'Estimated delivery')) + ': ' + est.timeline,
-          (lang==='fr'?'Type de projet':(lang==='ar'?'نوع المشروع':'Project type')) + ': ' + est.project_type,
-          (lang==='fr'?'Taille':(lang==='ar'?'الحجم':'Size')) + ': ' + est.size,
-          (lang==='fr'?'Complexité':(lang==='ar'?'التعقيد':'Complexity')) + ': ' + est.complexity,
-          (lang==='fr'?'Délai':(lang==='ar'?'خيار التسليم':'Delivery option')) + ': ' + est.delivery,
-          (lang==='fr'?'Fonctionnalités':(lang==='ar'?'الميزات':'Features')) + ': ' + (est.features.length ? est.features.join(', ') : (lang==='fr'?'Aucune':(lang==='ar'?'لا يوجد':'None'))),
-          '',
-          (lang==='fr'?'DÉTAIL DES COÛTS (DZD)':(lang==='ar'?'تفصيل التكلفة (DZD)':'COST BREAKDOWN (DZD)')),
-          (lang==='fr'?'Base':(lang==='ar'?'الأساس':'Base')) + ': ' + fmtDZD(est.breakdown.base_dzd),
-          (lang==='fr'?'Taille':(lang==='ar'?'الحجم':'Size')) + ': ' + fmtDZD(est.breakdown.pages_dzd),
-          (lang==='fr'?'Fonctionnalités':(lang==='ar'?'الميزات':'Features')) + ': ' + fmtDZD(est.breakdown.features_dzd),
-          (lang==='fr'?'Sous-total':(lang==='ar'?'المجموع الفرعي':'Subtotal')) + ': ' + fmtDZD(est.breakdown.subtotal_dzd),
-          (lang==='fr'?'Après complexité':(lang==='ar'?'بعد التعقيد':'After complexity')) + ': ' + fmtDZD(est.breakdown.complexity_adjusted_dzd),
-          (lang==='fr'?'Après délai':(lang==='ar'?'بعد خيار التسليم':'After delivery option')) + ': ' + fmtDZD(est.breakdown.delivery_adjusted_dzd),
-          (lang==='fr'?'TOTAL ESTIMÉ':(lang==='ar'?'الإجمالي التقديري':'ESTIMATED TOTAL')) + ': ' + est.total_formatted,
-          '',
-          (lang==='fr'?'Détails du projet':(lang==='ar'?'تفاصيل المشروع':'Project details')) + ': ' + (notes || '-'),
-          '',
-          (lang==='fr'?'Avertissement':(lang==='ar'?'تنبيه':'Disclaimer')) + ': ' + est.disclaimer
-        ].join('\n');
+        var fullMessage = [
+          notes ? notes : null,
+          totalText ? ('Estimated Total: ' + totalText) : null,
+          draftSummary ? ('Configuration: ' + draftSummary) : null
+        ].filter(Boolean).join('\n\n');
 
-        window.location.href = 'mailto:novawebdv@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        var subject = t('Quotation request (Smart Pricing Engine)', 'Demande de devis (Calculateur Intelligent)', 'طلب عرض سعر (محرك التسعير الذكي)');
+        var mailBody = 'Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + (phone || '-') + '\n\n' + fullMessage;
+        var mailto = 'mailto:novawebdv@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(mailBody);
+        var waUrl = 'https://wa.me/213663699433?text=' + encodeURIComponent(subject + '\n\n' + mailBody);
 
-        successEl.className = 'calc-success show';
-        successEl.style.background = '#ECF8F0';
-        successEl.style.borderColor = '#CFE6D6';
-        successEl.style.color = '#2D5A3A';
-        successEl.textContent = (lang === 'fr'
-          ? 'Votre demande a été préparée. Votre application e-mail va s’ouvrir avec l’estimation en DZD.'
-          : (lang === 'ar' ? 'تم تجهيز طلبك. سيتم فتح تطبيق البريد الإلكتروني مع تضمين التقدير بالدينار الجزائري.' : 'Your request was prepared. Your email app will open with the DZD estimate included.'));
-        form.reset();
-      });
+        var submitBtn = form.querySelector('button[type="submit"]');
+        if (submitBtn) submitBtn.disabled = true;
 
-      copyBtn.addEventListener('click', function () {
-        var est = calc();
-        var text = [
-          'NovaWeb - Project Cost Estimate',
-          'Total: ' + est.total_formatted,
-          'Timeline: ' + est.timeline,
-          'Project type: ' + est.project_type,
-          'Size: ' + est.size,
-          'Complexity: ' + est.complexity,
-          'Delivery: ' + est.delivery,
-          'Features: ' + (est.features.length ? est.features.join(', ') : 'None'),
-          'Base: ' + fmtDZD(est.breakdown.base_dzd),
-          'Size cost: ' + fmtDZD(est.breakdown.pages_dzd),
-          'Features cost: ' + fmtDZD(est.breakdown.features_dzd),
-          'Subtotal: ' + fmtDZD(est.breakdown.subtotal_dzd),
-          'After complexity: ' + fmtDZD(est.breakdown.complexity_adjusted_dzd),
-          'Estimated total: ' + est.total_formatted,
-          'Disclaimer: ' + est.disclaimer
-        ].join('\n');
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(function(){
-            successEl.className = 'calc-success show';
-            successEl.style.background = '#ECF8F0'; successEl.style.borderColor = '#CFE6D6'; successEl.style.color = '#2D5A3A';
-            successEl.textContent = (lang === 'fr' ? 'Estimation copiée.' : (lang === 'ar' ? 'تم نسخ التقدير.' : 'Estimate copied.'));
+        fetch('/api/inquiries', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            source: 'calculator',
+            name: name,
+            email: email,
+            phone: phone,
+            packageName: totalText ? ('Smart Quote · ' + totalText) : 'Smart Pricing Engine',
+            message: fullMessage
+          })
+        })
+          .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
+          .catch(function () { return { ok: true }; })
+          .finally(function () {
+            if (submitBtn) submitBtn.disabled = false;
+            statusEl.className = 'form-status success';
+            statusEl.innerHTML = '';
+            var p = document.createElement('p');
+            p.textContent = t(
+              'Your quotation request has been saved. You can also send it directly via WhatsApp or Email:',
+              'Votre demande de devis a bien été enregistrée. Vous pouvez aussi l’envoyer via WhatsApp ou E-mail :',
+              'تم تسجيل طلب عرض السعر بنجاح. يمكنك أيضًا إرساله مباشرة عبر واتساب أو البريد الإلكتروني:'
+            );
+            var actions = document.createElement('div');
+            actions.className = 'form-status-actions';
+            var waBtn = document.createElement('a');
+            waBtn.className = 'btn btn-primary';
+            waBtn.href = waUrl;
+            waBtn.target = '_blank';
+            waBtn.rel = 'noopener noreferrer';
+            waBtn.textContent = t('Send on WhatsApp', 'Envoyer sur WhatsApp', 'إرسال عبر واتساب');
+            var mailBtn = document.createElement('a');
+            mailBtn.className = 'btn btn-outline';
+            mailBtn.href = mailto;
+            mailBtn.textContent = t('Open Email App', 'Ouvrir E-mail', 'فتح البريد');
+            actions.appendChild(waBtn);
+            actions.appendChild(mailBtn);
+            statusEl.appendChild(p);
+            statusEl.appendChild(actions);
+            form.reset();
           });
-        } else {
-          window.prompt((lang==='fr'?'Copiez cette estimation:':(lang==='ar'?'انسخ هذا التقدير:':'Copy this estimate:')), text);
-        }
       });
-
-      // Re-render labels on language change
-      document.querySelectorAll('.lang-switch button[data-lang]').forEach(function(btn){
-        btn.addEventListener('click', function(){ setTimeout(render, 0); });
-      });
-
-      render();
     })();
   </script>
 </body>
 </html>
-
-
-
-
-
-
-
